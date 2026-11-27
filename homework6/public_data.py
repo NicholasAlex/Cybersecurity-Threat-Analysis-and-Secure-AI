@@ -5,7 +5,7 @@ public_data.py
 Loader for the public Malware API Call Dataset (mal-api-2019, IEEE DataPort,
 7,107 samples / 8 families) -- the dataset that unblocks HW6's privacy-utility
 curve, since federated learning on the CAPE data is already at chance (see
-CLAUDE.md).
+README.md, "Known result").
 
 Files under data/public/ (as downloaded from IEEE DataPort):
     mal-api-2019.zip         one member, all_analysis_data.txt: 7,107 lines,
